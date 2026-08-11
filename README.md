@@ -43,4 +43,18 @@ Run:
 python main.py
 Login
 Username: admin
-Password: admin123
+Password: 
+
+Database
+
+The application uses SQLite for storing:
+
+Student information
+Course information
+Student results
+Attendance records
+
+The database file is generated locally when the application runs.
+
+Author
+Prerna
